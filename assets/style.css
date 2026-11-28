@@ -1,0 +1,21 @@
+/* Grainroom — warm paper, ink and vermilion */
+.stMainBlockContainer { max-width: 1480px; padding: 3.8rem 4.5% 5rem; }
+[data-testid="stSidebar"] {border-right:1px solid #dcd9ce}
+[data-testid="stSidebarUserContent"] {padding-top:1.8rem}
+.wordmark {display:flex; align-items:center; gap:12px; font: bold 32px Georgia,serif; letter-spacing:-1.6px; margin-bottom:2rem}
+.wordmark i {width:34px; height:34px; border-radius:50%; background:repeating-linear-gradient(120deg,#ac3919 0 4px,transparent 4px 6px)}
+h1 {font: normal clamp(2.4rem,4vw,4rem)/1.1 Georgia,serif !important; letter-spacing:-.045em; padding-bottom:1rem !important}
+h2,h3 {font-family:Georgia,serif !important; font-weight:normal !important}
+[data-testid="stSidebar"] .stButton button {justify-content:flex-start; padding:.6rem 1rem; gap:.9rem}
+[data-testid="stSidebar"] .stButton button[kind=secondary] {background:transparent;border-color:transparent}
+[data-testid="stSidebar"] .stButton button[kind=secondary]:hover {background:#e5e1d6}
+[data-testid="stSidebar"] hr {margin:.7rem 0;border-color:#d2cfc3}
+button[kind], [data-baseweb="base-input"] {border-radius:7px !important}
+button[kind=secondary]{border-color:#d9d6c9}
+.count, [data-testid="stSidebar"] [data-testid="stCaptionContainer"] p {font:600 11px/1.5 Consolas,monospace;letter-spacing:.12em;color:#686557}
+.count {margin:1rem 0 .25rem; border-top:1px solid #dad7cb;padding-top:1rem}
+[class*="st-key-photo_"] {gap:.45rem; margin-bottom:1.6rem}
+[class*="st-key-photo_"] img {aspect-ratio: 3/2; object-fit:cover; border-radius:7px}
+.photo-title {font: 500 1.28rem/1.35 Georgia,serif; letter-spacing:-.025em;white-space:nowrap;text-overflow:ellipsis;overflow:hidden;padding-top:.35rem}
+.badge-tag {display:inline-block;background:#eeece4;color:#5c584a;padding:.2rem .5rem;border-radius:4px;margin:.12rem}
+@media(max-width:760px){.stMainBlockContainer{padding:4rem 1.1rem} .wordmark{margin-bottom:1rem}}
